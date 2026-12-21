@@ -69,7 +69,7 @@ This project is not an automated hiring evaluator, proctoring service, cloud syn
 
 ## Sample data
 
-All 20 sample questions and rubrics are original synthetic material licensed under MIT with this repository. They span algorithms, debugging, API design and system design.
+All 20 sample questions and rubrics are original synthetic material licensed under MITNC-1.0 with this repository. They span algorithms, debugging, API design and system design.
 
 ## Competitor difference
 
